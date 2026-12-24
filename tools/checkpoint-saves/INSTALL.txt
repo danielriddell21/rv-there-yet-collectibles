@@ -1,0 +1,40 @@
+RV There Yet? checkpoint saves
+==============================
+
+One save per checkpoint, with the RV already stocked.
+
+  MV-CP00 to MV-CP17   Mabutts Valley
+  YB-CP00 to YB-CP14   Mt. Yurbuttsk
+  SB-CP00 to SB-CP22   St. Buttin Bay
+
+CP00 is the start of the map. Golf Heaven is not included.
+
+Install
+-------
+1. Close the game.
+2. Back up this folder:
+   %LOCALAPPDATA%\Ride\Saved\SaveGames\<Steam ID>\
+3. Copy the .sav files you want into it. Each save is two files, for example
+   MV-CP05.sav and MV-CP05.meta.sav. Copy both.
+4. Start the game and pick the run from the save list.
+
+If Steam reports a cloud conflict, choose the files on this PC.
+
+In the RV
+---------
+Tools: drill, repair tool, winch controller, harpoon, nail gun and ammo, machete,
+flare gun, flare, bear spray, fire extinguisher, walkie-talkie, dartboard,
+beach paddle, EpiPen, scrap parts
+Food and drink: beer, burgers, nuggets, coconuts, coffee, champagne, spirits
+Supplies: grill, snow chain, turbo fuel, motor oil, oil barrel, snake antidote,
+lotion, volleyball, fireworks, dynamite, emergency balloons
+Roof and outside: truck flipper, jack pole, winch pole, ramp, balloon pack,
+tractor tube, spare wheel, planks
+
+Good to know
+------------
+- Starting at a checkpoint may unlock its "Reach checkpoint" achievement if you
+  don't have it yet. Skip these saves if you want to earn those yourself.
+- These don't touch PlayerProgression--1.sav, which holds your unlocks.
+- The game can save over a run as you play. Copy the files in again for a fresh one.
+- Unofficial and fan-made. Use at your own risk.

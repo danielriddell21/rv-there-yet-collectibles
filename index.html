@@ -66,6 +66,9 @@ button{cursor:pointer}
 .leg:focus-visible .track{outline:3px solid var(--mustard);outline-offset:2px}
 .drop{border:2px dashed var(--line);border-radius:14px;background:var(--panel);padding:14px 16px;display:flex;gap:14px;align-items:center;transition:border-color .15s,background .15s;cursor:pointer}
 .drop.over{border-color:var(--teal);background:var(--teal-soft)}
+.dl{display:inline-flex;margin-right:auto;white-space:nowrap;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:var(--rust);color:#1d2827;font-weight:700;font-size:14px;text-decoration:none}
+.dl:hover{filter:brightness(1.08)}
+.dl[hidden]{display:none}
 .tape{flex:none;width:64px;height:42px;border-radius:6px;background:var(--ink);position:relative}
 .tape::before{content:"";position:absolute;inset:6px 6px 15px;border-radius:2px;background:var(--mustard)}
 .tape::after{content:"";position:absolute;left:15px;right:15px;bottom:5px;height:8px;border-radius:6px;background:radial-gradient(circle at 5px 50%,var(--panel) 2px,transparent 3px),radial-gradient(circle at calc(100% - 5px) 50%,var(--panel) 2px,transparent 3px),var(--muted)}
@@ -172,7 +175,7 @@ button{cursor:pointer}
 .cpchip:hover{border-color:var(--ink);color:var(--ink)}
 .cpchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .empty{color:var(--muted);padding:18px;background:var(--panel);border-radius:10px}
-@media (max-width:980px){.top{grid-template-columns:1fr}.stage{grid-template-columns:1fr}.side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:980px){.top{grid-template-columns:1fr}.stage{grid-template-columns:minmax(0,1fr)}.side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:620px){.side{grid-template-columns:1fr}.sign{min-width:0;flex:1 1 140px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -218,6 +221,7 @@ button{cursor:pointer}
       <div class="stepper"><button type="button" id="prev" aria-label="Previous checkpoint">‹</button><button type="button" id="next" aria-label="Next checkpoint">›</button></div>
       <h2 id="crumbT"></h2><span class="count" id="crumbC"></span>
     </div>
+    <a class="dl" id="dl" download hidden></a>
     <div class="filters">
       <div class="chips" id="typeChips" role="group" aria-label="Item type"></div>
       <div class="chips" id="stateChips" role="group" aria-label="Status"></div>
@@ -497,6 +501,15 @@ function drawWorld(){
   svg.replaceChildren(...g);
 }
 
+/* ---------- checkpoint saves ---------- */
+const SAVES={mabutts:'MV',snow:'YB',jungle:'SB'};
+function drawSave(m){
+  const a=$('#dl'), pre=SAVES[m.id]; a.hidden=!pre; if(!pre) return;
+  const n=S.sel==null?null:S.sel>>1; /* a stretch of road uses the checkpoint it starts from */
+  a.href='saves/'+pre+(n==null?'-all':'-CP'+String(n).padStart(2,'0'))+'.zip';
+  a.textContent='⬇ Download '+(n==null?'all '+m.cps.length:S.sel%2===0?'save':n===0?'start save':'save '+n);
+  a.title='Start here with the RV stocked. Close the game, then copy the .sav files into your save folder. May unlock checkpoint achievements.';
+}
 /* ---------- page ---------- */
 function render(){
   const m=cur();
@@ -518,6 +531,7 @@ function render(){
   }));
 
   drawWorld();
+  drawSave(m);
 
   const cos=m.items.filter(i=>i.type!=='tape'),tp=m.items.filter(i=>i.type==='tape'),r=reachedOf(m),last=m.cps[m.cps.length-1].n;
   const gauge=(label,got,tot,sub,cls='')=>el('div',{class:'gauge '+cls},el('span',{class:'label'},label),el('div',{class:'v'},S.tokens&&got!=null?String(got):'–',el('small',{},' / '+tot)),el('div',{class:'bar'},Object.assign(el('i',{class:S.tokens&&got!=null&&tot&&got>=tot?'done':''}),{style:'width:'+(S.tokens&&got!=null&&tot?Math.round(got/tot*100):0)+'%'})),el('span',{class:'sub'},sub));
@@ -531,7 +545,7 @@ function render(){
   const inSel=it=>S.sel==null||it.ks.includes(S.sel);
   const scope=m.items.filter(inSel);
   $('#allBtn').setAttribute('aria-pressed',String(S.sel==null));
-  $('#crumbT').textContent=S.sel==null?m.name+', all stops':kTitle(S.sel);
+  $('#crumbT').textContent=S.sel==null?m.name:kTitle(S.sel);
   $('#crumbC').textContent=S.tokens?scope.filter(has).length+' of '+scope.length+' found':scope.length+' collectibles';
 
   const chip=(group,val,label)=>el('button',{class:'chip',type:'button','aria-pressed':String(S[group]===val),onclick:()=>{S[group]=val;savePrefs();render();}},label);

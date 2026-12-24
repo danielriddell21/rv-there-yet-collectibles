@@ -1,0 +1,76 @@
+{
+  "Tool_01": [
+    "/Game/Ride/Interactables/BP_Interactable_PowerDrill.BP_Interactable_PowerDrill_C",
+    "/Game/Ride/Interactables/BP_Interactable_RepairTool_01.BP_Interactable_RepairTool_01_C",
+    "/Game/Ride/Interactables/Winch/BP_Interactable_WinchController.BP_Interactable_WinchController_C",
+    "/Game/Ride/Interactables/Harpoon/BP_Interactable_Harpoon.BP_Interactable_Harpoon_C",
+    "/Game/Ride/Interactables/NailGun/BP_Interactable_NailGun.BP_Interactable_NailGun_C",
+    "/Game/Ride/Interactables/Machete/BP_Interactable_Machete.BP_Interactable_Machete_C"
+  ],
+  "Shelf": [
+    "/Game/Ride/Interactables/Misc/Grill/BP_Interactable_OneTimeGrill.BP_Interactable_OneTimeGrill_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_BeerPack_01.BP_Interactable_BeerPack_01_C",
+    "/Game/Ride/Interactables/SnowChain/BP_Interactable_SnowChain.BP_Interactable_SnowChain_C",
+    "/Game/Ride/Interactables/TurboFuel/BP_Interactable_TurboFuel.BP_Interactable_TurboFuel_C",
+    "/Game/Ride/Interactables/MotorOil/BP_Interactable_MotorOil.BP_Interactable_MotorOil_C",
+    "/Game/Ride/Interactables/OilBarrel/BP_Interactable_OilBarrel.BP_Interactable_OilBarrel_C",
+    "/Game/Ride/Interactables/EmergencyBalloons/BP_Interactable_EmergencyBalloons.BP_Interactable_EmergencyBalloons_C",
+    "/Game/Ride/Interactables/FireExtinguisher/BP_Interactable_FireExtinguisher.BP_Interactable_FireExtinguisher_C",
+    "/Game/Ride/Interactables/BeachPaddle/BP_Interactable_BeachPaddle.BP_Interactable_BeachPaddle_C",
+    "/Game/Ride/Interactables/Fireworks/BP_Interactable_FireWorks.BP_Interactable_FireWorks_C",
+    "/Game/Ride/Interactables/Dynamite/BP_Interactable_DynamiteWithFuse.BP_Interactable_DynamiteWithFuse_C",
+    "/Game/Ride/Interactables/Dart/BP_Interactable_DartBoard.BP_Interactable_DartBoard_C"
+  ],
+  "ShelfSmall": [
+    "/Game/Ride/Interactables/Misc/Food/Burger/BP_Interactable_BurgerPack_01.BP_Interactable_BurgerPack_01_C",
+    "/Game/Ride/Interactables/Misc/Food/Nuggets/BP_Interactable_NuggetCan.BP_Interactable_NuggetCan_C",
+    "/Game/Ride/Interactables/Misc/Food/ChoppableFood/BP_Interactable_ChoppableFood_Coconut.BP_Interactable_ChoppableFood_Coconut_C",
+    "/Game/Ride/Interactables/Misc/Food/ChoppableFood/BP_Interactable_ChoppedFood_Coconut.BP_Interactable_ChoppedFood_Coconut_C",
+    "/Game/Ride/Interactables/Antidote/BP_Interactable_SnakeAntidote.BP_Interactable_SnakeAntidote_C",
+    "/Game/Ride/Interactables/Lotion/BP_Interactable_Lotion.BP_Interactable_Lotion_C",
+    "/Game/Ride/Interactables/Misc/Vollyboll/BP_Interactable_VollyBoll.BP_Interactable_VollyBoll_C",
+    "/Game/Ride/Interactables/Dynamite/BP_Interactable_DynamiteWithTrigger.BP_Interactable_DynamiteWithTrigger_C",
+    "/Game/Ride/Interactables/BearSpray/BP_Interactable_BearSpray.BP_Interactable_BearSpray_C",
+    "/Game/Ride/Interactables/FlareGun/BP_Interactable_FlareGun.BP_Interactable_FlareGun_C",
+    "/Game/Ride/Interactables/Flare/BP_Interactable_Flare.BP_Interactable_Flare_C",
+    "/Game/Ride/Interactables/Epipen/BP_Interactable_EpiPen.BP_Interactable_EpiPen_C",
+    "/Game/Ride/Interactables/WalkieTalkie/BP_Interactable_WalkieTalkie.BP_Interactable_WalkieTalkie_C",
+    "/Game/Ride/Interactables/NailGun/BP_Interactable_NailGun_Ammo.BP_Interactable_NailGun_Ammo_C",
+    "/Game/Ride/Interactables/Repair_ResourcePart/BP_Interactable_Parts.BP_Interactable_Parts_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_BeerPack_01.BP_Interactable_BeerPack_01_C"
+  ],
+  "Drink": [
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_Beer.BP_Interactable_Beer_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_Beer.BP_Interactable_Beer_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_Beer.BP_Interactable_Beer_C",
+    "/Game/Ride/Interactables/Misc/Food/Coffee/BP_Interactable_Coffee.BP_Interactable_Coffee_C",
+    "/Game/Ride/Interactables/Misc/Food/Champagne/BP_Interactable_Champagne.BP_Interactable_Champagne_C",
+    "/Game/Ride/Interactables/Misc/Food/Drinks/BP_Interactable_Drink_Coconut.BP_Interactable_Drink_Coconut_C",
+    "/Game/Ride/Interactables/EmptyBottle/BP_Interactable_Sprit.BP_Interactable_Sprit_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_Beer.BP_Interactable_Beer_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_Beer.BP_Interactable_Beer_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_Beer.BP_Interactable_Beer_C",
+    "/Game/Ride/Interactables/Misc/Food/Beer/BP_Interactable_Beer.BP_Interactable_Beer_C"
+  ],
+  "TruckRoof": [
+    "/Game/Ride/Interactables/TruckFlipper/BP_Interactable_TruckFlipper.BP_Interactable_TruckFlipper_C",
+    "/Game/Ride/Interactables/WinchPole/BP_Interactable_WinchPole.BP_Interactable_WinchPole_C",
+    "/Game/Ride/Interactables/Ramp/BP_Interactable_Ramp.BP_Interactable_Ramp_C",
+    "/Game/Ride/Interactables/BalloonPack/BP_Interactable_Actor_BalloonPack.BP_Interactable_Actor_BalloonPack_C",
+    "/Game/Ride/Interactables/TractorWheel/BP_Interactable_Actor_Rideable_TractorWheel.BP_Interactable_Actor_Rideable_TractorWheel_C",
+    "/Game/Ride/Interactables/PowerJackPole/BP_Interactable_PowerJackPole.BP_Interactable_PowerJackPole_C"
+  ],
+  "TruckPlankHolder": [
+    "/Game/Ride/Interactables/BP_Interactable_Plank.BP_Interactable_Plank_C",
+    "/Game/Ride/Interactables/BP_Interactable_BigPlank.BP_Interactable_BigPlank_C"
+  ],
+  "WheelHook": [
+    "/Game/Ride/Interactables/BP_Interactable_Wheel.BP_Interactable_Wheel_C"
+  ],
+  "GloveCompartment": [
+    "/Game/Ride/Interactables/HowToPlayManual/BP_Interactable_HowToManual.BP_Interactable_HowToManual_C"
+  ],
+  "Map": [
+    "/Game/Ride/Interactables/Misc/Map/BP_Interactable_Map.BP_Interactable_Map_C"
+  ]
+}
