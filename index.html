@@ -69,6 +69,9 @@ button{cursor:pointer}
 .dl{display:inline-flex;margin-right:auto;white-space:nowrap;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:var(--rust);color:#1d2827;font-weight:700;font-size:14px;text-decoration:none}
 .dl:hover{filter:brightness(1.08)}
 .dl[hidden]{display:none}
+.foot{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.foot a{color:inherit}
+.foot a:hover{color:var(--ink)}
 .tape{flex:none;width:64px;height:42px;border-radius:6px;background:var(--ink);position:relative}
 .tape::before{content:"";position:absolute;inset:6px 6px 15px;border-radius:2px;background:var(--mustard)}
 .tape::after{content:"";position:absolute;left:15px;right:15px;bottom:5px;height:8px;border-radius:6px;background:radial-gradient(circle at 5px 50%,var(--panel) 2px,transparent 3px),radial-gradient(circle at calc(100% - 5px) 50%,var(--panel) 2px,transparent 3px),var(--muted)}
@@ -229,6 +232,12 @@ button{cursor:pointer}
   </div>
 
   <div id="items"></div>
+
+  <footer class="foot">
+    <a href="https://github.com/danielriddell21/rv-there-yet-golf-helper">Golf helper mod: reset a lost ball, save your scores</a>
+    <a href="https://github.com/danielriddell21/rv-there-yet-collectibles">Source on GitHub</a>
+    <span>Unofficial and fan-made.</span>
+  </footer>
 </div>
 
 <div class="scrim" id="scrim" hidden>
@@ -504,7 +513,14 @@ function drawWorld(){
 /* ---------- checkpoint saves ---------- */
 const SAVES={mabutts:'MV',snow:'YB',jungle:'SB'};
 function drawSave(m){
-  const a=$('#dl'), pre=SAVES[m.id]; a.hidden=!pre; if(!pre) return;
+  const a=$('#dl'), pre=SAVES[m.id], golf=m.id==='golf'; a.hidden=!pre&&!golf; a.toggleAttribute('download',!!pre);
+  if (golf){
+    a.href='https://github.com/danielriddell21/rv-there-yet-golf-helper';
+    a.textContent='⛳ Get the golf helper mod';
+    a.title='Puts a lost ball back where you hit it, and saves your scores. Needs UE4SS.';
+    return;
+  }
+  if(!pre) return;
   const n=S.sel==null?null:S.sel>>1; /* a stretch of road uses the checkpoint it starts from */
   a.href='saves/'+pre+(n==null?'-all':'-CP'+String(n).padStart(2,'0'))+'.zip';
   a.textContent='⬇ Download '+(n==null?'all '+m.cps.length:S.sel%2===0?'save':n===0?'start save':'save '+n);
