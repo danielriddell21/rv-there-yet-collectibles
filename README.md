@@ -24,7 +24,7 @@ Pick a stop on the map and use the download button in the bar below it. With "Al
 | Mt. Yurbuttsk | `YB-CP00` to `YB-CP14` |
 | St. Búttin Bay | `SB-CP00` to `SB-CP22` |
 
-Golf Heaven isn't included. To install, close the game, back up your save folder, and copy both files for each save you want (`MV-CP05.sav` and `MV-CP05.meta.sav`) into `%LOCALAPPDATA%\Ride\Saved\SaveGames\<Steam ID>\`. Full steps are in `INSTALL.txt` in the zip.
+Golf Heaven isn't included, but the [golf helper mod](https://github.com/danielriddell21/rv-there-yet-golf-helper) can save and reload your scores there. To install, close the game, back up your save folder, and copy both files for each save you want (`MV-CP05.sav` and `MV-CP05.meta.sav`) into `%LOCALAPPDATA%\Ride\Saved\SaveGames\<Steam ID>\`. Full steps are in `INSTALL.txt` in the zip.
 
 - Starting at a checkpoint may unlock its "reach checkpoint" achievement if you don't have it yet.
 - The saves contain no player data and don't touch `PlayerProgression--1.sav`, which holds your unlocks.
